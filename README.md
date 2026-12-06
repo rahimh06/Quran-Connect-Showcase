@@ -4,7 +4,7 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_it_now-16a34a?style=for-the-badge)](https://quranconnect-operations-demo.adminqc.workers.dev)
 
-Quran Connect is a production-oriented web application designed to streamline the daily operations of an online Quran academy. It centralizes student management, international class scheduling, attendance, reminders, compensation calculations and monthly reporting.
+Quran Connect is a production web application designed to streamline the daily operations of an online Quran academy. It centralizes student management, international class scheduling, attendance, reminders, compensation calculations and monthly reporting.
 
 ## Live Demo
 
@@ -28,6 +28,63 @@ Quran Connect is a production-oriented web application designed to streamline th
 - **Security:** Role-based access control, authenticated API endpoints and teacher-specific data isolation.
 - **Responsive Interface:** Desktop and mobile support with dark and light themes.
 
+## Application Screenshots
+
+All screenshots contain synthetic demonstration data.
+
+### Weekly Scheduling
+
+<img width="100%" alt="Weekly teaching calendar" src="https://github.com/user-attachments/assets/669ac072-dcd5-4f39-ace8-8286113d8b38" />
+
+### International Class Scheduling
+
+![International Class Scheduling](screenshots/create-class.webp)
+
+### Student Management
+
+![Student Management Dashboard](screenshots/students.webp)
+
+### Attendance & Audit History
+
+![Attendance Tracking and Audit History](screenshots/attendance-history.webp)
+
+### Invoice & Compensation Calculator
+
+![Invoice and Billing Calculator](screenshots/billing.webp)
+
+### Monthly Reporting
+
+![Monthly Report Preview](screenshots/monthly-report.webp)
+
+The platform generates mobile-friendly PDF reports combining compensation calculations, attendance statistics, student check-ins and individual billing breakdowns.
+
+**[View Example Monthly Report (PDF)](samples/sample-monthly-report.pdf)**
+
+<details>
+<summary><strong>Additional Screenshots</strong></summary>
+
+### Daily Schedule & Attendance
+
+![Daily Attendance](screenshots/daily-attendance.webp)
+
+### Teacher Management
+
+![Teacher Management](screenshots/teachers.webp)
+
+### Add Student
+
+![Add Student Modal](screenshots/add-student.webp)
+
+### Edit Student
+
+![Edit Student Modal](screenshots/edit-student.webp)
+
+### Upcoming Class Reminders
+
+![Upcoming Class Reminders](screenshots/reminders.webp)
+
+</details>
+
 ## Technology Stack
 
 | Layer | Technologies |
@@ -43,6 +100,8 @@ Quran Connect is a production-oriented web application designed to streamline th
 
 ## Architecture
 
+### Production Environment
+
 ```mermaid
 flowchart TD
     A[React Frontend] --> B[ASP.NET Core API]
@@ -51,6 +110,17 @@ flowchart TD
     D --> E[PostgreSQL]
     B --> F[NodaTime Scheduling]
     A --> G[Client-side PDF Reports]
+```
+
+### Demo Environment
+
+```mermaid
+flowchart TD
+    A[Public Demo - Cloudflare Workers] --> B[React Frontend]
+    B --> C[Simulated Authentication]
+    B --> D[In-memory Mock Backend]
+    D --> E[Seeded Synthetic Data]
+    B --> F[Client-side PDF Reports]
 ```
 
 The public demo uses a separate frontend build with simulated authentication and an in-memory mock backend. It does not access real student records or production services.
@@ -64,10 +134,12 @@ The public demo uses a separate frontend build with simulated authentication and
 - Cross-device reminder persistence.
 - Server-side validation and access control.
 - Build-time isolation between production and demo environments.
+- Reproducible synthetic datasets using seeded generation.
+- Client-side PDF generation without external reporting services.
 
 ## Project Status
 
-Developed as a real-world operational application, with a publicly accessible interactive demonstration.
+Developed and deployed as a real-world operational application, with a publicly accessible interactive demonstration.
 
 The production source code is maintained in a private repository to protect internal business logic and operational information. This repository serves as the public project showcase.
 
