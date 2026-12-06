@@ -1,17 +1,17 @@
-# Quran Connect
+# Quran Connect Operations
 
 ### Full-Stack Academy Management Platform
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_it_now-16a34a?style=for-the-badge)](https://quranconnect-operations-demo.adminqc.workers.dev)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Explore_Portal-16a34a?style=for-the-badge)](https://quranconnect-operations-demo.adminqc.workers.dev)
 
-Quran Connect is a production web application designed to streamline the daily operations of an online Quran academy. It centralizes student management, international class scheduling, attendance, reminders, compensation calculations and monthly reporting.
+Quran Connect Operations is a full-stack operations management platform developed for [Quran Connect](https://quranconnect.co), an online Quran academy. It centralizes student management, international class scheduling, attendance, reminders, compensation calculations and monthly reporting.
 
 ## Live Demo
 
 **[Explore the interactive demo](https://quranconnect-operations-demo.adminqc.workers.dev)**
 
 - No login or installation required.
-- Fully interactive administration dashboard.
+- Interactive administration dashboard.
 - Randomly generated synthetic data.
 - Changes reset upon refreshing the page.
 - Isolated from the production database and backend.
@@ -132,16 +132,22 @@ The public demo uses a separate frontend build with simulated authentication and
 - Chronological attendance and makeup reconciliation.
 - Immutable, versioned financial records.
 - Cross-device reminder persistence.
-- Server-side validation and access control.
+- Server-side validation and role-based access control.
 - Build-time isolation between production and demo environments.
 - Reproducible synthetic datasets using seeded generation.
 - Client-side PDF generation without external reporting services.
 
 ## Project Status
 
-Developed and deployed as a real-world operational application, with a publicly accessible interactive demonstration.
+Developed and deployed as a real-world operational application for an online Quran academy, with a publicly accessible interactive demonstration.
 
 The production source code is maintained in a private repository to protect internal business logic and operational information. This repository serves as the public project showcase.
+
+## Links
+
+- **[Interactive Portal Demo](https://quranconnect-operations-demo.adminqc.workers.dev)**
+- **[Official Academy Website](https://quranconnect.co)**
+- **[Example Monthly Report](samples/sample-monthly-report.pdf)**
 
 ## Developer
 
